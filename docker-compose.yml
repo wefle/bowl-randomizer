@@ -1,0 +1,33 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nextjs_app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=postgresql://b_user:super_secret_pwd@db:5432/b_db
+    depends_on:
+      - db
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm run dev
+
+  db:
+    image: postgres:16-alpine
+    container_name: b_db
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=b_user
+      - POSTGRES_PASSWORD=super_secret_pwd
+      - POSTGRES_DB=b_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database:/docker-entrypoint-initdb.d
+  
+volumes:
+  postgres_data:

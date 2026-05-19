@@ -1,0 +1,28 @@
+.resultContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 35vw;
+}
+.resultListContainer{
+    overflow: scroll;
+    height: 50vh;
+    width: 100%;
+    padding: 5%;
+    margin: 5% 0;
+    border: 2px solid var(--color-7);
+}
+.resultList{
+    scroll-behavior: smooth;
+}
+.overviewContainer{
+    margin-bottom: 5%;
+}
+.overviewContainer div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.overviewContainer span{
+    color: var(--color-7);
+}
