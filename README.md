@@ -11,7 +11,7 @@ werden automatisch anhand eines gewählten Kalorienziels berechnet.
 ### Willkommen-Seite
 ![Welcome Screen](./screenshots/welcome-screen.png)
 
-### Preferenzen
+### Präferenzen
 ![Preferences Screen](./screenshots/preferences-screen.png)
 
 #### Benutzerdefinierte Liste für Zutaten
