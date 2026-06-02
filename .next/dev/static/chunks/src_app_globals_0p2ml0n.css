@@ -1,0 +1,103 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+:root {
+  --color-1: #f2a0bc;
+  --color-2: #f2a898;
+  --color-3: #f5c07a;
+  --color-4: #fae97a;
+  --color-5: #aadb9a;
+  --color-6: #7acfb0;
+  --color-7: #3d4f5c;
+}
+
+html, body {
+  background-color: var(--color-4);
+  max-width: 100vw;
+  color: var(--color-7);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+body {
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  margin: 5% 10%;
+  display: flex;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 3em;
+}
+
+h2 {
+  font-size: 2.5em;
+}
+
+h3 {
+  font-size: 2em;
+}
+
+h4 {
+  font-size: 1.5em;
+}
+
+p {
+  font-size: 1.2em;
+}
+
+button {
+  border: 2px solid var(--color-7);
+  color: #fff;
+  width: 100%;
+  box-shadow: 4px 4px 0px 0px var(--color-7);
+  background-color: #f2a0bc;
+  border-radius: 100px;
+  margin-bottom: 5%;
+  padding: 10px;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+button:hover {
+  box-shadow: none;
+  transition: all .1s ease-in-out;
+  transform: translate(4px, 4px);
+}
+
+ul {
+  width: 100%;
+  list-style-type: none;
+}
+
+li {
+  background-color: var(--color-6);
+  border: 2px solid var(--color-7);
+  box-shadow: 4px 4px 0px 0px var(--color-7);
+  border-radius: 100px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5%;
+  padding: 2% 5%;
+  display: flex;
+}
+
+span {
+  color: #fff;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+/*# sourceMappingURL=src_app_globals_0p2ml0n.css.map*/

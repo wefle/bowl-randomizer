@@ -1,0 +1,88 @@
+/* [project]/src/app/preferences/preferences.module.css [app-client] (css) */
+.preferences-module__rfbs8a__preferences {
+  flex-direction: column;
+  justify-content: center;
+  min-width: 35vw;
+  display: flex;
+}
+
+.preferences-module__rfbs8a__preferences form {
+  flex-direction: column;
+  justify-content: center;
+  margin: 5% 0;
+  display: flex;
+}
+
+.preferences-module__rfbs8a__formGroup {
+  flex-direction: column;
+  margin-bottom: 5%;
+  display: flex;
+}
+
+.preferences-module__rfbs8a__formGroup label {
+  margin-bottom: 1%;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.preferences-module__rfbs8a__formGroup input, .preferences-module__rfbs8a__formGroup select {
+  border: 2px solid var(--color-7);
+  color: var(--color-7);
+  accent-color: var(--color-6);
+  background-color: #fff;
+  border-radius: 50px;
+  padding: 2%;
+}
+
+.preferences-module__rfbs8a__formGroup select:focus {
+  outline: 2px solid var(--color-6);
+}
+
+.preferences-module__rfbs8a__msg {
+  color: var(--color-6);
+  margin-bottom: 2%;
+  font-weight: bold;
+}
+
+.preferences-module__rfbs8a__popUp {
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.preferences-module__rfbs8a__popUp form {
+  background-color: var(--color-4);
+  border: 2px solid var(--color-7);
+  min-width: 35vw;
+  box-shadow: 4px 4px 0px 0px var(--color-7);
+  padding: 2%;
+}
+
+.preferences-module__rfbs8a__bigScrollContainer, .preferences-module__rfbs8a__scrollContainer {
+  border: 2px solid var(--color-7);
+  scroll-behavior: smooth;
+  margin: 5% 0;
+  padding: 2%;
+  overflow: scroll;
+}
+
+.preferences-module__rfbs8a__bigScrollContainer {
+  height: 50vh;
+}
+
+.preferences-module__rfbs8a__scrollContainer {
+  height: 20vh;
+}
+
+.preferences-module__rfbs8a__scrollContainer input[type="checkbox"] {
+  accent-color: var(--color-6);
+  width: 18px;
+  height: 18px;
+}
+
+/*# sourceMappingURL=src_app_preferences_preferences_module_04gb77k.css.map*/

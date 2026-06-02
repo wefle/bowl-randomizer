@@ -20,8 +20,6 @@ export const createPreferences = async(initialState: any, formData: FormData) =>
         const budget = formData.get("budget")?.toString();
         const calories = formData.get("calories")?.toString();
 
-        console.log(calories)
-
         if(calories && parseInt(calories) < 1){
             return {success: false, error: 'Gesamtkalorien müssen einen Wert von mehr als 0 haben.' };
         }

@@ -27,13 +27,13 @@ export default function IngredientComponent(
   const [result, setResult] = useState<string[]>([]);
   const [trys, setTrys] = useState(num);
 
-  const fetchCarbs = async() => {
+  const fetchIngredients = async() => {
     const ingredientList = await getIngredient(type);
     console.log(ingredientList);
     setIngredients(ingredientList);
   }
 
-  const filterCarbs = async() => {
+  const filterIngredients = async() => {
     const cookies = await getPreferences();
     if(cookies && ingredients){
         const preferences = JSON.parse(cookies.value);
@@ -53,13 +53,13 @@ export default function IngredientComponent(
   }
 
   useEffect(() => {
-    fetchCarbs();
+    fetchIngredients();
   }, []);
 
   useEffect(() => {
     if(!ingredients) return;
 
-    filterCarbs();
+    filterIngredients();
   }, [ingredients]);
 
   const handleRandomizer = async() => {

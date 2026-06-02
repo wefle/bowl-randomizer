@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///app/src/app/components/ingredients.module.css"],"sourcesContent":[".ingredientsContainer{\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n    min-width: 35vw;\n}\n.ingredientsContainer h1,\n.ingredientsContainer p,\n.info {\n    margin-bottom: 5%;\n}"],"names":[],"mappings":"AAAA;;;;;;;AAMA"}}]
+}

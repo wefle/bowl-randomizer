@@ -1,0 +1,5 @@
+{
+  "/ingredients/carbs/page": "app/ingredients/carbs/page.js",
+  "/page": "app/page.js",
+  "/preferences/page": "app/preferences/page.js"
+}

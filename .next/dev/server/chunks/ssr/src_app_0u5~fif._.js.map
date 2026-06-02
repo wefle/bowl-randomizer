@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/app/page.module.css [app-ssr] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"welcome\": \"page-module___8aEwW__welcome\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA"}},
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///app/src/app/page.tsx"],"sourcesContent":["\"use client\";\nimport styles from \"./page.module.css\";\n\nimport { useRouter } from \"next/navigation\";\n\nexport default function Home() {\n  const router = useRouter();\n  const handleNavigation = () => {\n    router.push(\"/preferences\");\n  }\n  return (\n    <main className={styles.welcome}>\n      <h1>Willkommen!</h1>\n      <button onClick={handleNavigation}>Los Geht's</button>\n    </main>\n  );\n}"],"names":["Home","router","handleNavigation","push","className","welcome","onClick"],"mappings":";;;;;AACA;AAEA;AAHA;;;;AAKe,SAASA;IACtB,MAAMC,SAAS,IAAA,+IAAS;IACxB,MAAMC,mBAAmB;QACvBD,OAAOE,IAAI,CAAC;IACd;IACA,qBACE,8OAAC;QAAKC,WAAW,yIAAM,CAACC,OAAO;;0BAC7B,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;gBAAOC,SAASJ;0BAAkB;;;;;;;;;;;;AAGzC"}}]
+}

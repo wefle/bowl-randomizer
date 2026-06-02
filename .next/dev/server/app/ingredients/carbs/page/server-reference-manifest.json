@@ -1,0 +1,53 @@
+{
+  "node": {
+    "008ae4c07388f43ae84bf30830398f2e768e0b3159": {
+      "workers": {
+        "app/ingredients/carbs/page": {
+          "moduleId": "[project]/.next-internal/server/app/ingredients/carbs/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/data/preferences.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/data/food.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/src/app/data/ingredient.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "getPreferences",
+          "filename": "src/app/data/preferences.tsx"
+        }
+      },
+      "exportedName": "getPreferences",
+      "filename": "src/app/data/preferences.tsx"
+    },
+    "40bd3ab79feb3d15f6f97d2edd7e5a038ac2fda185": {
+      "workers": {
+        "app/ingredients/carbs/page": {
+          "moduleId": "[project]/.next-internal/server/app/ingredients/carbs/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/data/preferences.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/data/food.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/src/app/data/ingredient.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "setFood",
+          "filename": "src/app/data/food.tsx"
+        }
+      },
+      "exportedName": "setFood",
+      "filename": "src/app/data/food.tsx"
+    },
+    "407b79b4eea56a82f3d306029c26897f967db06abf": {
+      "workers": {
+        "app/ingredients/carbs/page": {
+          "moduleId": "[project]/.next-internal/server/app/ingredients/carbs/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/data/preferences.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/data/food.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/src/app/data/ingredient.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "deleteIngredient",
+          "filename": "src/app/data/ingredient.tsx"
+        }
+      },
+      "exportedName": "deleteIngredient",
+      "filename": "src/app/data/ingredient.tsx"
+    },
+    "40489d6549d5191e8d4d716bcaf0b3403ec5f8f4c0": {
+      "workers": {
+        "app/ingredients/carbs/page": {
+          "moduleId": "[project]/.next-internal/server/app/ingredients/carbs/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/data/preferences.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/data/food.tsx [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/src/app/data/ingredient.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "getIngredient",
+          "filename": "src/app/data/ingredient.tsx"
+        }
+      },
+      "exportedName": "getIngredient",
+      "filename": "src/app/data/ingredient.tsx"
+    }
+  },
+  "edge": {}
+}

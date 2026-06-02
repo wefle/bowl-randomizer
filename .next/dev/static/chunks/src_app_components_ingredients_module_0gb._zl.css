@@ -1,0 +1,13 @@
+/* [project]/src/app/components/ingredients.module.css [app-client] (css) */
+.ingredients-module__SWVUbq__ingredientsContainer {
+  flex-direction: column;
+  justify-content: center;
+  min-width: 35vw;
+  display: flex;
+}
+
+.ingredients-module__SWVUbq__ingredientsContainer h1, .ingredients-module__SWVUbq__ingredientsContainer p, .ingredients-module__SWVUbq__info {
+  margin-bottom: 5%;
+}
+
+/*# sourceMappingURL=src_app_components_ingredients_module_0gb._zl.css.map*/
