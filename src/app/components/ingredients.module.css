@@ -1,0 +1,11 @@
+.ingredientsContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 35vw;
+}
+.ingredientsContainer h1,
+.ingredientsContainer p,
+.info {
+    margin-bottom: 5%;
+}

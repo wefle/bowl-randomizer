@@ -3,7 +3,7 @@
 import { cookies } from "next/headers";
 import pool from "../../lib/db";
 
-export interface Topping{
+export interface Ingredient{
     id: number;
     name: string;
     category: string;
@@ -17,13 +17,13 @@ export interface Topping{
     is_expensive: boolean;
 }
 
-export const getToppings = async() => {
+export const getIngredient = async(type: string) => {
     try{
-        const result = await pool.query("SELECT * FROM ingredients WHERE category='topping'");
+        const result = await pool.query("SELECT * FROM ingredients WHERE category=$1", [type]);
         const cookieStore = await cookies();
-        const toppingCookies = cookieStore.get("topping");
-        if(toppingCookies){
-            const filteredList = JSON.parse(toppingCookies.value);
+        const ingredientCookies = cookieStore.get(type);
+        if(ingredientCookies){
+            const filteredList = JSON.parse(ingredientCookies.value);
             return result.rows.filter((item) => {
                 const filteredItem = filteredList.find((elem: any) => elem.id === item.id);
                 if(filteredItem.checked) return true;
@@ -33,10 +33,16 @@ export const getToppings = async() => {
         else return result.rows;
     }
     catch(e){
-        console.error("Fehler beim Laden der Toppings.", e);
+        console.error("Fehler beim Laden der Zutaten", e);
     }
 }
-export const setToppings = async(filteredCarbs: any) => {
+
+export const setIngredient = async(filteredCarbs: any, type: string) => {
     const cookieStore = await cookies();
-    cookieStore.set("topping", JSON.stringify(filteredCarbs));
+    cookieStore.set(type, JSON.stringify(filteredCarbs));
+}
+
+export const deleteIngredient = async(type: string) => {
+    const cookieStore = await cookies();
+    cookieStore.delete(type);
 }

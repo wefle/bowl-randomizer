@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { deleteFood, getFood } from "../cookies/food";
+import { deleteFood, getFood } from "../data/food";
 import { useRouter } from "next/navigation";
-import { getPreferences } from "../cookies/preferences";
+import { getPreferences } from "../data/preferences";
 import styles from "./result.module.css";
 
 interface Overview{

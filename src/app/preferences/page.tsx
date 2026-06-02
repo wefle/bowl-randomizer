@@ -1,15 +1,10 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { createPreferences } from "../cookies/preferences";
+import { createPreferences } from "../data/preferences";
 import { useActionState, useEffect, useRef, useState } from "react";
 import styles from "./preferences.module.css";
-import { getCarbs, setCarbs } from "../data/carbs";
-import { getProtein, setProtein } from "../data/protein";
-import { getFats, setFats } from "../data/fats";
-import { getVegetables, setVegetables } from "../data/vegetables";
-import { getSauces, setSauces } from "../data/sauce";
-import { getToppings, setToppings } from "../data/toppings";
+import { getIngredient, setIngredient } from "../data/ingredient";
 
 const initialState = { success: false, error: '' };
 
@@ -54,22 +49,22 @@ export default function Preferences() {
   }, [state]);
 
   const fetchFoodLists = async() => { 
-    const carbList = await getCarbs();
+    const carbList = await getIngredient("carbs");
     if(carbList) _setCarbs(carbList);
 
-    const proteinList = await getProtein();
+    const proteinList = await getIngredient("protein");
     if(proteinList) _setProtein(proteinList);
 
-    const fatsList = await getFats();
+    const fatsList = await getIngredient("fats");
     if(fatsList) _setFats(fatsList);
 
-    const vegList = await getVegetables();
+    const vegList = await getIngredient("fiber");
     if(vegList) _setVegetables(vegList);
 
-    const sauceList = await getSauces();
+    const sauceList = await getIngredient("sauce");
     if(sauceList) _setSauces(sauceList);
 
-    const toppingsList = await getToppings();
+    const toppingsList = await getIngredient("topping");
     if(toppingsList) _setTopping(toppingsList);
   }
 
@@ -89,17 +84,17 @@ export default function Preferences() {
   const handleSubmit = async(event: any) => {
     event.preventDefault();
     const selectedCarbs = carbs.filter((item) => checkedItems[item.id]);
-    await setCarbs(selectedCarbs);
+    await setIngredient(selectedCarbs, "carbs");
     const selectedProtein = protein.filter((item) => checkedItems[item.id]);
-    await setProtein(selectedProtein);
+    await setIngredient(selectedProtein, "protein");
     const selectedFats = fats.filter((item) => checkedItems[item.id]);
-    await setFats(selectedFats);
+    await setIngredient(selectedFats, "fats");
     const selectedVegetables = vegetable.filter((item) => checkedItems[item.id]);
-    await setVegetables(selectedVegetables);
+    await setIngredient(selectedVegetables, "vegetables");
     const selectedSauces = sauces.filter((item) => checkedItems[item.id]);
-    await setSauces(selectedSauces);
+    await setIngredient(selectedSauces, "sauces");
     const selectedTopping = topping.filter((item) => checkedItems[item.id]);
-    await setToppings(selectedTopping);
+    await setIngredient(selectedTopping, "topping");
     if(popUpContainer.current) popUpContainer.current.style.display = "none";
   }
 
